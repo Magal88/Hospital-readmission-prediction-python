@@ -27,9 +27,7 @@ This project uses patient and hospital-stay data to predict whether a patient wi
 | Random Forest | 0.818 | 0.749 | 0.754 | 0.757 | 0.741 | 0.826 |
 | XGBoost | 0.821 | 0.745 | 0.729 | 0.715 | 0.774 | 0.803 |
 
-- The three models performed similarly. **Logistic Regression is the preferred model** because it is easier to interpret and its AUC is only 0.008 below XGBoost.
-- **Age, previous readmissions and length of stay** were the most influential variables in the XGBoost model.
-- AUC and balanced accuracy are the main metrics. Because most patients were readmitted, predicting readmission for everyone would give an F1 of 0.87 but a specificity of 0.
+
 
 ## Requirements
 
